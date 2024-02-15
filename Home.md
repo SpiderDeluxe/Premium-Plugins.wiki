@@ -25,8 +25,12 @@ Each server command can be modified, both in description and name (and in permis
 To get support for purchased plugins, join the [Discord community](https://discord.gg/KqNxgKVpAc)and you will receive all the information you need in no time, both from staff and from
 
 # Link
-Fiverr: 
+Fiverr: https://it.fiverr.com/spiderdeluxe/create-a-custom-mincreaft-plugin-for-you
+
 Discord: https://discord.gg/KqNxgKVpAc
+
 MCMarket: todo
+
 BuiltByBit: todo
+
 Polymart: todo
