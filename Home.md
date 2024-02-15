@@ -19,4 +19,14 @@ See how you can edit all the messages related to the plugin, remember that the p
 Each command requires permission to be used, which makes the experience customisable to your needs, here you will see how
 
 ## Commands
-Each server command can be modified, both in description and name (and in permissions if you see the previous paragraph), which makes the experience customisable to your needs, here you will see how
+Each server command can be modified, both in description and name (and in permissions if you see the previous paragraph), which makes the experience customisable to your needs, here you will see how.
+
+# Support 
+To get support for purchased plugins, join the [Discord community](https://discord.gg/KqNxgKVpAc)and you will receive all the information you need in no time, both from staff and from
+
+# Link
+Fiverr: 
+Discord: https://discord.gg/KqNxgKVpAc
+MCMarket: todo
+BuiltByBit: todo
+Polymart: todo
