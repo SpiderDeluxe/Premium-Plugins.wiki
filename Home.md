@@ -22,15 +22,11 @@ Each command requires permission to be used, which makes the experience customis
 Each server command can be modified, both in description and name (and in permissions if you see the previous paragraph), which makes the experience customisable to your needs, here you will see how.
 
 # Support 
-To get support for purchased plugins, join the [Discord community](https://discord.gg/KqNxgKVpAc)and you will receive all the information you need in no time, both from staff and from
+To get support for purchased plugins, join the [Discord community](https://discord.gg/KqNxgKVpAc) and you will receive all the information you need in no time, both from staff and from
 
 # Link
-Fiverr: https://it.fiverr.com/spiderdeluxe/create-a-custom-mincreaft-plugin-for-you
+[Fiverr](https://it.fiverr.com/spiderdeluxe/create-a-custom-mincreaft-plugin-for-you)
 
-Discord: https://discord.gg/KqNxgKVpAc
+[Discord](https://discord.gg/KqNxgKVpAc)
 
-MCMarket: todo
-
-BuiltByBit: todo
-
-Polymart: todo
+[BuiltByBit](https://builtbybit.com/resources/claimsprotection.39654/)
