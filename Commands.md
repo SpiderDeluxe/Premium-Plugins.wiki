@@ -33,3 +33,27 @@ All command sections consider the name of the default command, obviously the arg
 ## List of Claim
 * Command: 
 * Description: 
+
+# Claim’s Members Commands
+## Add a member to your claim
+* Command: 
+* Description: 
+## Remove a member from your claim
+* Command: 
+* Description: 
+
+
+# ClaimBlocks Commands
+## Buy claimblocks
+* Command: 
+* Description: 
+## Sell claimblocks
+* Command: 
+* Description: 
+## See your claimblocks
+* Command: 
+* Description: 
+## Watch progress to earn claimblocks
+* Command: 
+* Description: 
+
