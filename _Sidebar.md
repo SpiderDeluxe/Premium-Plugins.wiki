@@ -1,4 +1,5 @@
-[Home](https://github.com/SpiderDeluxe/Premium-Plugins/wiki)
+About
+* [Home](https://github.com/SpiderDeluxe/Premium-Plugins/wiki)
 
 ClaimsProtection
 * [Installation](https://github.com/SpiderDeluxe/Premium-Plugins/wiki/Installation)
