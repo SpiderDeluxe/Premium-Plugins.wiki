@@ -6,7 +6,7 @@ Here you will see all the game features that the plugin alters and how they work
 
 The other sections deal specifically with modifying and customising these functionalities.
 
-## [Installation]
+## [Installation](https://github.com/SpiderDeluxe/Premium-Plugins/wiki/Installation)
 Installation is straightforward and simple. However, there is always something to check. Click on the section even if you are an expert.
 ## [Configuration](https://github.com/SpiderDeluxe/Premium-Plugins/wiki/Configuration)
 ClaimsProtection uses YAML file syntax to keep settings clean and easy for the human eye to examine. Click on the section to learn how to handle .yml files.
