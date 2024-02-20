@@ -18,7 +18,7 @@ See how you can edit all the messages related to the plugin, remember that the p
 ## [Permissions](https://github.com/SpiderDeluxe/Premium-Plugins/wiki/Permissions)
 Each command requires permission to be used, which makes the experience customisable to your needs, here you will see how
 
-## Commands
+## [Commands](https://github.com/SpiderDeluxe/Premium-Plugins/wiki/Commands)
 Each server command can be modified, both in description and name (and in permissions if you see the previous paragraph), which makes the experience customisable to your needs, here you will see how.
 
 # Support 
