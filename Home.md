@@ -15,7 +15,7 @@ Each setting has a small description to guide you to the correct configuration.
 ## Localization
 
 See how you can edit all the messages related to the plugin, remember that the plugin uses a YML syntax system (so please read the previous paragraph).
-## [Permission](https://github.com/SpiderDeluxe/Premium-Plugins/wiki/Permission)
+## [Permissions](https://github.com/SpiderDeluxe/Premium-Plugins/wiki/Permissions)
 Each command requires permission to be used, which makes the experience customisable to your needs, here you will see how
 
 ## Commands
